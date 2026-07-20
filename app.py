@@ -1,5 +1,7 @@
 import streamlit as st
 from PIL import Image
+import tempfile
+from ocr import extract_text
 
 st.set_page_config(page_title="Fake UPI Detector")
 
@@ -16,4 +18,13 @@ if uploaded:
 
     st.image(image, use_container_width=True)
 
-    st.success("Image Loaded Successfully")
+    # Save uploaded image temporarily
+    with tempfile.NamedTemporaryFile(delete=False, suffix=".png") as tmp:
+        image.save(tmp.name)
+
+        extracted = extract_text(tmp.name)
+
+    st.subheader("OCR Result")
+
+    for line in extracted:
+        st.write(line)
