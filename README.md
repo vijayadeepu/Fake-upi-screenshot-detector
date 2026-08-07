@@ -63,6 +63,30 @@ Upload Screenshot
 
 ---
 
+## Screenshots
+
+### 1. Home Screen
+
+The landing page allows users to upload a UPI payment screenshot for analysis.
+
+![Home Screen](screenshots/photo_2026-08-07_17-51-34.jpg)
+
+---
+
+### 2. Screenshot Uploaded
+
+After selecting an image, the uploaded screenshot is displayed before analysis begins.
+
+![Screenshot Uploaded](screenshots/photo_2026-08-07_17-51-54.jpg)
+
+---
+
+### 3. Analysis Results
+
+The application extracts payment details, calculates the fraud score, performs Error Level Analysis (ELA), and provides a final verdict with supporting reasons.
+
+![Analysis Results](screenshots/photo_2026-08-07_17-51-49.jpg)
+
 ## Project Structure
 
 ```text
